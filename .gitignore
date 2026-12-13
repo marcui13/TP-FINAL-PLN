@@ -1,0 +1,18 @@
+# Dataset (descargado desde Google Drive)
+fuentes_de_informacion/
+
+# Python / Jupyter / Colab
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Bases locales / temporales
+chroma_db/
+*.db
+*.sqlite
+*.rdb
+*.png
+.DS_Store
